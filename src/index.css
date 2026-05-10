@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-background: #F8FAFC;
+  --color-secondary: #EEF4FF;
+  --color-primary: #4F46E5;
+  --color-accent: #06B6D4;
+  --color-textMain: #0F172A;
+  --color-textSub: #64748B;
+  --color-success: #22C55E;
+  
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-textMain font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  .glass-dark {
+    @apply bg-white/90 backdrop-blur-lg border border-white/30 shadow-md;
+  }
+}
